@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AuraHealth AI - Healthcare & Direct Booking</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">🏥 AuraHealth <span>AI</span></div>
+        <div class="subtitle">IBM Bob Powered Healthcare Access</div>
+    </header>
+
+    <main class="container">
+        <!-- Live Queue Banner -->
+        <section class="card queue-status-card">
+            <h2>⏱️ Live Clinic Queue Status</h2>
+            <div class="queue-grid">
+                <div class="stat-box">
+                    <span class="stat-label">Currently Serving</span>
+                    <span class="stat-value" id="current-token">A-012</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-label">Est. Wait Time</span>
+                    <span class="stat-value" id="wait-time">~10 mins</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-label">Status</span>
+                    <span class="badge badge-green">Fast-Track Active</span>
+                </div>
+            </div>
+        </section>
+
+        <div class="grid-layout">
+            <!-- Direct Queue Booking Module -->
+            <section class="card booking-section">
+                <h2>📅 Direct Appointment & Fast Ticket</h2>
+                <p class="description">Skip the physical queue by booking your direct digital token.</p>
+                <form id="booking-form">
+                    <div class="form-group">
+                        <label for="patient-name">Patient Name</label>
+                        <input type="text" id="patient-name" placeholder="John Doe" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" placeholder="+1234567890" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="department">Department</label>
+                        <select id="department">
+                            <option value="General Medicine">General Medicine</option>
+                            <option value="Pediatrics">Pediatrics & Child Care</option>
+                            <option value="Maternal Care">Maternal Health</option>
+                            <option value="Vaccination">Vaccination Drive</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="slot-time">Preferred Slot</label>
+                        <select id="slot-time">
+                            <option value="10:00 AM">10:00 AM - 11:00 AM</option>
+                            <option value="11:30 AM">11:30 AM - 12:30 PM</option>
+                            <option value="02:00 PM">02:00 PM - 03:00 PM</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Book Direct Token</button>
+                </form>
+
+                <div id="ticket-result" class="ticket-box hidden">
+                    <h3>✅ Booking Confirmed!</h3>
+                    <p>Token Code: <strong id="res-token"></strong></p>
+                    <p>Ticket ID: <span id="res-id"></span></p>
+                    <p>Est. Wait: <span id="res-wait"></span> mins</p>
+                    <small>Please show this digital token at clinic entry.</small>
+                </div>
+            </section>
+
+            <!-- Multilingual AI Health Assistant -->
+            <section class="card assistant-section">
+                <h2>💬 Multilingual Health Companion</h2>
+                <div class="lang-selector">
+                    <label for="lang-select">Language:</label>
+                    <select id="lang-select">
+                        <option value="en">English</option>
+                        <option value="hi">हिंदी (Hindi)</option>
+                        <option value="es">Español (Spanish)</option>
+                    </select>
+                </div>
+                
+                <div class="chat-window" id="chat-window">
+                    <div class="chat-msg bot-msg">
+                        <strong>AuraBot:</strong> Hello! Ask me about maternal health, vaccination, or how to skip lines.
+                    </div>
+                </div>
+
+                <form id="chat-form" class="chat-input-form">
+                    <input type="text" id="user-input" placeholder="Ask a health query..." required>
+                    <button type="submit" class="btn btn-secondary">Send</button>
+                </form>
+            </section>
+        </div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
