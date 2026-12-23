@@ -1,7 +1,7 @@
 # AuraHealth AI - Multilingual Healthcare Assistant & Direct Queue Management
 
 ## Overview
-AuraHealth AI is an IBM Bob-powered healthcare solution designed to enhance healthcare accessibility in rural and underserved areas. It provides simplified, multilingual health information, preventive care awareness, and a direct appointment booking system to eliminate heavy hospital queues.
+AuraHealth AI is a healthcare solution designed to enhance healthcare accessibility in rural and underserved areas. It provides simplified, multilingual health information, preventive care awareness, and a direct appointment booking system to eliminate heavy hospital queues.
 
 ## Key Features
 - **Multilingual Healthcare Assistant**: Answers queries in simple language (English, Hindi, Spanish, Swahili, Tamil).
